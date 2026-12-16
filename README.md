@@ -36,10 +36,10 @@ Ejemplo de solicitud:
 .
 ├── .agents/skills/       # Skills descubribles por Codex en este repositorio
 ├── references/           # Reglas compartidas y catálogo de estilos
-└── semana12/             # Encargo Tecsup: brief, prompt y fotos originales
+└── examples/             # Encargos de ejemplo y material de referencia
 ```
 
-`semana12/` conserva un caso académico anterior como archivo de referencia. No es una plantilla universal ni define por sí solo los estilos personales de esta biblioteca. Los créditos y las condiciones de uso de sus fotos están documentados en `semana12/assets/peru/FOTOS.md`.
+El ejemplo [`modelo-economico-peru-tecsup-2026`](examples/modelo-economico-peru-tecsup-2026/README.md) conserva un encargo académico completo, su brief y sus fotos acreditadas. Es material de referencia de un proyecto concreto, no una skill ni una plantilla universal. Las skills reutilizables están únicamente en `.agents/skills/`.
 
 ## Calidad y referencias
 
